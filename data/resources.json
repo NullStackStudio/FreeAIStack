@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Ollama",
+    "category": "Language models",
+    "description": "Local model runner with HTTP API",
+    "source": "https://github.com/ollama/ollama",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity and model-specific terms may apply.",
+    "reviewed": null
+  },
+  {
+    "name": "llama.cpp",
+    "category": "Language models",
+    "description": "Local inference runtime",
+    "source": "https://github.com/ggml-org/llama.cpp",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity and model-specific terms may apply.",
+    "reviewed": null
+  },
+  {
+    "name": "whisper.cpp",
+    "category": "Speech",
+    "description": "Local speech transcription",
+    "source": "https://github.com/ggml-org/whisper.cpp",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity and model-specific terms may apply.",
+    "reviewed": null
+  },
+  {
+    "name": "Tesseract",
+    "category": "OCR",
+    "description": "Extract text from images locally",
+    "source": "https://github.com/tesseract-ocr/tesseract",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity and model-specific terms may apply.",
+    "reviewed": null
+  }
+]
