@@ -3,53 +3,17 @@
 <style>body{font:16px system-ui;background:#101522;color:#e9eef9;max-width:960px;margin:auto;padding:32px}h1{font-size:clamp(2rem,6vw,4rem);margin-bottom:0}a{color:#a8d5ff}input,select{font:inherit;padding:12px;border:1px solid #65738a;border-radius:8px;background:#192337;color:white;max-width:100%;box-sizing:border-box}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}article{padding:20px;border:1px solid #46536a;border-radius:12px;background:#192337}label{display:inline-block;margin:8px 12px 8px 0}button{font:inherit;padding:10px}</style>
 <h1>FreeAIStack</h1><p>Find AI tools without a software subscription. Start with local, open-source resources.</p><p>Free software does not mean free hardware or unrestricted model usage. Hosted plans are not covered by this initial catalog.</p>
 <label>Search <input id="q" type="search" placeholder="Name, category, license"></label><label>Category <select id="category"><option value="">All categories</option></select></label><button id="export">Download JSON</button><p id="count" role="status"></p><section id="results"></section>
-<script type="application/json" id="catalog">[
-  {
-    "name": "Ollama",
-    "category": "Language models",
-    "description": "Local model runner with HTTP API",
-    "source": "https://github.com/ollama/ollama",
-    "license": "MIT",
-    "access": "Free local software",
-    "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": "2026-12-09"
-  },
-  {
-    "name": "llama.cpp",
-    "category": "Language models",
-    "description": "Local inference runtime",
-    "source": "https://github.com/ggml-org/llama.cpp",
-    "license": "MIT",
-    "access": "Free local software",
-    "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": "2026-12-09"
-  },
-  {
-    "name": "whisper.cpp",
-    "category": "Speech",
-    "description": "Local speech transcription",
-    "source": "https://github.com/ggml-org/whisper.cpp",
-    "license": "MIT",
-    "access": "Free local software",
-    "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": "2026-12-09"
-  },
-  {
-    "name": "Tesseract",
-    "category": "OCR",
-    "description": "Extract text from images locally",
-    "source": "https://github.com/tesseract-ocr/tesseract",
-    "license": "Apache-2.0",
-    "access": "Free local software",
-    "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": "2026-12-09"
-  }
-]</script>
+
 <script>
-const data=JSON.parse(document.getElementById('catalog').textContent);
+async function init(){
+const response=await fetch('data/resources.json');
+if(!response.ok) throw new Error('Catalog unavailable');
+const data=await response.json();
 const q=document.getElementById('q'), category=document.getElementById('category'), results=document.getElementById('results');
 function search(query,cat){const terms=query.toLowerCase().trim().split(/\s+/);return data.filter(r=>(!cat||r.category===cat)&&terms.every(t=>Object.values(r).join(' ').toLowerCase().includes(t)))}
 for(const name of [...new Set(data.map(r=>r.category))].sort()) category.add(new Option(name,name));
-function render(){const matches=search(q.value,category.value);results.replaceChildren();document.getElementById('count').textContent=matches.length+' of '+data.length+' resources';for(const r of matches){const card=document.createElement('article');const title=document.createElement('h2');title.textContent=r.name;card.append(title);for(const value of [r.category+' · '+r.license,r.description,r.access,r.limits,'Source reviewed: '+r.reviewed]){const p=document.createElement('p');p.textContent=value;card.append(p)}const link=document.createElement('a');link.href=r.source;link.textContent='Official source';card.append(link);results.append(card)}}
+function render(){const matches=search(q.value,category.value);results.replaceChildren();document.getElementById('count').textContent=matches.length+' of '+data.length+' resources';for(const r of matches){const card=document.createElement('article');const title=document.createElement('h2');title.textContent=r.name;card.append(title);for(const value of [r.category+' · '+r.license,r.description,r.access,r.limits,'Source review: '+(r.reviewed||'Pending verification')]){const p=document.createElement('p');p.textContent=value;card.append(p)}const link=document.createElement('a');link.href=r.source;link.textContent='Official source';card.append(link);results.append(card)}}
 q.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('export').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='freeaistack.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});render();
+}
+init().catch(()=>{document.getElementById('count').textContent='Unable to load catalog. Serve this site over HTTP.'});
 </script></html>
