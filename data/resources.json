@@ -7,7 +7,7 @@
     "license": "MIT",
     "access": "Free local software",
     "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": null
+    "reviewed": "2026-12-09"
   },
   {
     "name": "llama.cpp",
@@ -17,7 +17,7 @@
     "license": "MIT",
     "access": "Free local software",
     "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": null
+    "reviewed": "2026-12-09"
   },
   {
     "name": "whisper.cpp",
@@ -27,7 +27,7 @@
     "license": "MIT",
     "access": "Free local software",
     "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": null
+    "reviewed": "2026-12-09"
   },
   {
     "name": "Tesseract",
@@ -37,6 +37,116 @@
     "license": "Apache-2.0",
     "access": "Free local software",
     "limits": "Hardware, electricity and model-specific terms may apply.",
-    "reviewed": null
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "faster-whisper",
+    "category": "Speech",
+    "description": "Whisper transcription using CTranslate2",
+    "source": "https://github.com/SYSTRAN/faster-whisper",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Transformers",
+    "category": "Language models",
+    "description": "Model inference and training library",
+    "source": "https://github.com/huggingface/transformers",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Diffusers",
+    "category": "Image generation",
+    "description": "Diffusion pipelines for image, audio and video generation",
+    "source": "https://github.com/huggingface/diffusers",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Sentence Transformers",
+    "category": "Embeddings",
+    "description": "Text embeddings and reranking",
+    "source": "https://github.com/huggingface/sentence-transformers",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "scikit-learn",
+    "category": "Machine learning",
+    "description": "Classical machine learning algorithms",
+    "source": "https://github.com/scikit-learn/scikit-learn",
+    "license": "BSD-3-Clause",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "spaCy",
+    "category": "Language processing",
+    "description": "Natural language processing pipelines",
+    "source": "https://github.com/explosion/spaCy",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Keras",
+    "category": "Machine learning",
+    "description": "Neural network development library",
+    "source": "https://github.com/keras-team/keras",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "ONNX Runtime",
+    "category": "Model inference",
+    "description": "Cross-platform model inference engine",
+    "source": "https://github.com/microsoft/onnxruntime",
+    "license": "MIT",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "ComfyUI",
+    "category": "Image generation",
+    "description": "Node-based generative AI workflows",
+    "source": "https://github.com/Comfy-Org/ComfyUI",
+    "license": "GPL-3.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Chroma",
+    "category": "Vector storage",
+    "description": "Local embedding database",
+    "source": "https://github.com/chroma-core/chroma",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
+  },
+  {
+    "name": "Qdrant",
+    "category": "Vector storage",
+    "description": "Self-hosted vector search engine",
+    "source": "https://github.com/qdrant/qdrant",
+    "license": "Apache-2.0",
+    "access": "Free local software",
+    "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
+    "reviewed": "2026-12-09"
   }
 ]
