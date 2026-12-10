@@ -8,6 +8,8 @@ def validate(rows):
         raise ValueError("Expected a nonempty catalog")
     seen = set()
     for row in rows:
+        if not isinstance(row, dict):
+            raise ValueError("Expected a resource object")
         for key in ("name", "category", "description", "source", "license", "access", "limits"):
             if not isinstance(row.get(key), str) or not row[key].strip():
                 raise ValueError(f"Missing or invalid {key}")
@@ -21,7 +23,12 @@ def validate(rows):
         if "reviewed" not in row:
             raise ValueError("Missing review status")
         if row["reviewed"] is not None:
-            date.fromisoformat(row["reviewed"])
+            reviewed = date.fromisoformat(row["reviewed"])
+            if reviewed > date.today():
+                raise ValueError("Review date is in the future")
+            evidence = row.get("license_source", "")
+            if not isinstance(evidence, str) or not evidence.startswith(row["source"].rstrip("/") + "/blob/"):
+                raise ValueError("Reviewed resource requires official license evidence")
     return len(rows)
 
 if __name__ == "__main__":
