@@ -37,6 +37,14 @@ class CatalogTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     validate([dict(self.row, source=source)])
 
+    def test_missing_license_evidence(self):
+        row = dict(self.row)
+        row.pop("license_source", None)
+        with self.assertRaises(ValueError):
+            validate([row])
+        with self.assertRaises(ValueError):
+            validate([dict(self.row, license_source="https://example.org/LICENSE")])
+
     def test_review_dates(self):
         self.assertEqual(validate([dict(self.row, reviewed=None)]), 1)
         self.assertEqual(validate([dict(self.row, reviewed="2026-12-09")]), 1)
