@@ -163,5 +163,125 @@
     "limits": "Hardware, electricity, dependencies and model-specific terms may apply. Hosted services are excluded.",
     "reviewed": "2026-12-10",
     "license_source": "https://github.com/qdrant/qdrant/blob/master/LICENSE"
+  },
+  {
+    "name": "Open WebUI",
+    "category": "Language models",
+    "description": "Browser interface for local model runners",
+    "source": "https://github.com/open-webui/open-webui",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "GPT4All",
+    "category": "Language models",
+    "description": "Desktop local model runner",
+    "source": "https://github.com/nomic-ai/gpt4all",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "Piper",
+    "category": "Speech",
+    "description": "Local text-to-speech engine",
+    "source": "https://github.com/OHF-Voice/piper1-gpl",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "Vosk",
+    "category": "Speech",
+    "description": "Offline speech recognition",
+    "source": "https://github.com/alphacep/vosk-api",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "PaddleOCR",
+    "category": "OCR",
+    "description": "Document text extraction",
+    "source": "https://github.com/PaddlePaddle/PaddleOCR",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "EasyOCR",
+    "category": "OCR",
+    "description": "Multilingual image text recognition",
+    "source": "https://github.com/JaidedAI/EasyOCR",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "FAISS",
+    "category": "Vector storage",
+    "description": "Similarity search library",
+    "source": "https://github.com/facebookresearch/faiss",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "LanceDB",
+    "category": "Vector storage",
+    "description": "Embedded vector database",
+    "source": "https://github.com/lancedb/lancedb",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "MLX",
+    "category": "Machine learning",
+    "description": "Array and machine learning framework for Apple Silicon",
+    "source": "https://github.com/ml-explore/mlx",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "MLX LM",
+    "category": "Language models",
+    "description": "Language model inference on Apple Silicon",
+    "source": "https://github.com/ml-explore/mlx-lm",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "OpenVINO",
+    "category": "Model inference",
+    "description": "Inference optimization toolkit",
+    "source": "https://github.com/openvinotoolkit/openvino",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
+  },
+  {
+    "name": "KoboldCpp",
+    "category": "Language models",
+    "description": "Local model inference interface",
+    "source": "https://github.com/LostRuins/koboldcpp",
+    "license": "Pending verification",
+    "access": "Local software; terms pending verification",
+    "limits": "Check upstream license, model terms, hardware requirements and availability before use.",
+    "reviewed": null
   }
 ]
