@@ -14,6 +14,10 @@ Clone this repository, run `python3 -m http.server 8000` in its root, then visit
 
 Select a project in the stack builder to see suggested components. Document search combines OCR, embeddings, vector storage and a model runner; integration code is not included. Use search, category and license filters to narrow the catalog. Download JSON exports the entire catalog for reuse.
 
+## Compare tools
+
+Use Add to comparison on up to three catalog cards. The comparison shows category, use case, license, access, limitations and official links. Search and filters do not reset selections. Remove a tool or clear the comparison to start again. Selections reset on page reload.
+
 ## Validate
 
 Run `python3 scripts/validate.py` from any directory. This checks structure, duplicate names and HTTPS source URLs, not live availability or licensing claims.
