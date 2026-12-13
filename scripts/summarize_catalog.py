@@ -11,7 +11,7 @@ def summarize(entries):
     return {
         'total': len(entries),
         'categories': dict(sorted(Counter(str(e.get('category') or 'Uncategorized') for e in entries).items())),
-        'pending_reviews': sorted(str(e.get('name', 'Unnamed')) for e in entries if not e.get('review_date')),
+        'pending_reviews': sorted(str(e.get('name', 'Unnamed')) for e in entries if not e.get('reviewed')),
     }
 
 
