@@ -41,4 +41,5 @@ for(const id of ['goal','device','ram'])document.getElementById(id).addEventList
 q.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('export').addEventListener('click',()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='freeaistack.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});render();
 }
 init().catch(()=>{document.getElementById('count').textContent='Unable to load catalog. Serve this site over HTTP.'});
-</script></html>
+</script><!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "434f1c3ef17d40ed974dfbefd77f8634"}'></script><!-- End Cloudflare Web Analytics -->
+</html>
